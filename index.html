@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Harshine R — Full Stack Developer</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="in"><b>Harshine R</b><nav style="display:flex;gap:16px"><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a></nav><button class="icon" id="theme" aria-label="Switch light or dark theme">Theme</button></div></header>
+<main>
+<div class="hero">
+ <div>
+  <h1>Harshine R</h1>
+  <p>Computer science student in Coimbatore, learning to build full stack and AI-powered apps. I like software that notices when something goes wrong and helps people fix it.</p>
+  <div class="cta"><a class="btn" href="#projects">See my projects</a><a class="btn alt" href="#contact">Get in touch</a></div>
+ </div>
+ <div class="panel" aria-live="polite">
+  <h2>Try Project Sentinel</h2>
+  <small>A mini version of my hackathon idea: detect, diagnose, recover, verify.</small>
+  <div id="svcs"></div>
+  <div id="log"><div>All services healthy.</div></div>
+  <button class="btn" id="break">Break a service</button>
+ </div>
+</div>
+
+<section id="projects">
+ <h2>Projects</h2>
+ <p class="sub">Filter by type, then tap a card to read more.</p>
+ <div class="chips" id="chips"></div>
+ <div class="grid" id="grid"></div>
+</section>
+
+<section id="journey">
+ <h2>Journey</h2>
+ <p class="sub">Learning by building, interning and entering hackathons.</p>
+ <div class="cols">
+  <ul class="tl">
+   <li><b>CodeAlpha, Full Stack Development Intern</b><em>Virtual, 20 Nov 2026 to 20 Dec 2026</em></li>
+   <li><b>Deloitte and TATA programs</b><em>Virtual program experience</em></li>
+   <li><b>Research paper accepted</b><em>"MediCare+ – Smart Healthcare Management System", IJRPR Volume 7, Issue 10</em></li>
+   <li><b>OSD Hackathon and 24-Hour Hackathon</b><em>Participant</em></li>
+   <li><b>NPTEL, Cloud Computing</b><em>Certification course</em></li>
+  </ul>
+  <div>
+   <h3 style="margin-bottom:12px">Skills</h3>
+   <div class="skills">
+    <div><b>Languages</b><span class="tag">Python</span><span class="tag">Java</span></div>
+    <div><b>Frontend</b><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">React.js</span></div>
+    <div><b>Backend</b><span class="tag">Node.js</span><span class="tag">Express.js</span></div>
+    <div><b>Database</b><span class="tag">MongoDB</span></div>
+   </div>
+   <p class="sub" style="margin-top:22px">Education: B.E. Computer Science, 2nd year, Sri Shakthi Institute of Engineering and Technology. CGPA 7.36 / 10.</p>
+  </div>
+ </div>
+</section>
+
+<section id="contact" class="contact">
+ <h2>Let's build something</h2>
+ <p class="sub">Open to internships and projects in full stack and AI-powered apps.</p>
+ <button class="btn" id="copy">Copy email address</button>
+ <p class="sub" id="msg" style="margin-top:14px">harshinecbe@gmail.com · Coimbatore, Tamil Nadu</p>
+</section>
+</main>
+<footer>Built by Harshine R</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
